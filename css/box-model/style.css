@@ -1,0 +1,8 @@
+.box{
+    width: 400px;
+    height: 400px;
+    margin: 50px ;
+    border: 2px solid orange;
+    padding: 20px;
+    box-sizing: border-box;
+}

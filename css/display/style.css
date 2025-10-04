@@ -1,0 +1,22 @@
+nav{
+    border: 1px solid black;
+    padding: 20px;
+    background-color: blueviolet;
+}
+li{
+    display: inline;
+    margin: 30px;
+    border: 1px solid red;
+    padding: 10px;
+}
+/* ul{ 
+    text-align: centre ;
+}*/
+ul{
+    text-align: end ;
+}
+li:hover{
+    background-color: darkgreen;
+    color: darkblue;
+    font-family: fantasy;
+}   
